@@ -1,0 +1,26 @@
+order_id,customer_id,product_name,quantity,price_per_unit,order_date,status
+1001,C001,Laptop,1,1200.00,2023-01-15,pending
+1002,C002,Mouse,2,25.50,2023-01-15,shipped
+1003,C001,Keyboard,1,75.00,2023-01-16,delivered
+1004,C003,Monitor,1,300.00,2023-01-16,pending
+1005,C004,Webcam,1,50.00,2023-01-17,shipped
+1006,C002,Headphones,1,150.00,2023-01-17,delivered
+1007,C005,SSD Drive,1,80.00,2023-01-18,pending
+1008,C001,Laptop Bag,1,40.00,2023-01-18,shipped
+1009,C003,Printer,1,200.00,2023-01-19,delivered
+1010,C006,USB Hub,3,15.00,2023-01-19,pending
+1011,C004,External HDD,1,100.00,2023-01-20,shipped
+1012,C007,Microphone,1,60.00,2023-01-20,delivered
+1013,C005,Router,1,90.00,2023-01-21,pending
+1014,C002,Gaming Chair,1,250.00,2023-01-21,shipped
+1015,C001,Desk Lamp,1,35.00,2023-01-22,delivered
+1016,C008,Smartwatch,1,180.00,2023-01-22,pending
+1017,C003,Graphics Card,1,400.00,2023-01-23,shipped
+1018,C006,Power Bank,2,30.00,2023-01-23,delivered
+1019,C004,Wireless Charger,1,20.00,2023-01-24,pending
+1020,C007,VR Headset,1,500.00,2023-01-24,shipped
+1021,C005,Smart Speaker,1,70.00,2023-01-25,delivered
+1022,C008,E-Reader,1,120.00,2023-01-25,pending
+1023,C001,Monitor Stand,1,20.00,2023-01-26,shipped
+1024,C002,Webcam,1,50.00,2023-01-26,delivered
+1025,C003,Keyboard,1,75.00,2023-01-27,pending

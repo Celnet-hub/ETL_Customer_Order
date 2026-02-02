@@ -1,0 +1,26 @@
+order_id,customer_id,product_name,quantity,price_per_unit,order_date,status,total_price,Discount Eligibility
+1001,C001,Laptop,1,1200.0,2023-01-15,Pending,1200.0,Qualify
+1002,C002,Mouse,2,25.5,2023-01-15,Shipped,51.0,Not eligible
+1003,C001,Keyboard,1,75.0,2023-01-16,Delivered,75.0,Not eligible
+1004,C003,Monitor,1,300.0,2023-01-16,Pending,300.0,Qualify
+1005,C004,Webcam,1,50.0,2023-01-17,Shipped,50.0,Not eligible
+1006,C002,Headphones,1,150.0,2023-01-17,Delivered,150.0,Qualify
+1007,C005,SSD Drive,1,80.0,2023-01-18,Pending,80.0,Not eligible
+1008,C001,Laptop Bag,1,40.0,2023-01-18,Shipped,40.0,Not eligible
+1009,C003,Printer,1,200.0,2023-01-19,Delivered,200.0,Qualify
+1010,C006,USB Hub,3,15.0,2023-01-19,Pending,45.0,Not eligible
+1011,C004,External HDD,1,100.0,2023-01-20,Shipped,100.0,Not eligible
+1012,C007,Microphone,1,60.0,2023-01-20,Delivered,60.0,Not eligible
+1013,C005,Router,1,90.0,2023-01-21,Pending,90.0,Not eligible
+1014,C002,Gaming Chair,1,250.0,2023-01-21,Shipped,250.0,Qualify
+1015,C001,Desk Lamp,1,35.0,2023-01-22,Delivered,35.0,Not eligible
+1016,C008,Smartwatch,1,180.0,2023-01-22,Pending,180.0,Qualify
+1017,C003,Graphics Card,1,400.0,2023-01-23,Shipped,400.0,Qualify
+1018,C006,Power Bank,2,30.0,2023-01-23,Delivered,60.0,Not eligible
+1019,C004,Wireless Charger,1,20.0,2023-01-24,Pending,20.0,Not eligible
+1020,C007,VR Headset,1,500.0,2023-01-24,Shipped,500.0,Qualify
+1021,C005,Smart Speaker,1,70.0,2023-01-25,Delivered,70.0,Not eligible
+1022,C008,E-Reader,1,120.0,2023-01-25,Pending,120.0,Qualify
+1023,C001,Monitor Stand,1,20.0,2023-01-26,Shipped,20.0,Not eligible
+1024,C002,Webcam,1,50.0,2023-01-26,Delivered,50.0,Not eligible
+1025,C003,Keyboard,1,75.0,2023-01-27,Pending,75.0,Not eligible
